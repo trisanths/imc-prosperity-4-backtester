@@ -1,6 +1,6 @@
 # IMC Prosperity 4 Backtester
 
-A backtester for [IMC Prosperity 4](https://prosperity.imc.com/) algorithms, forked from the Prosperity 3 backtester. The output format closely matches the official submission environment so it remains compatible with existing visualizer tooling.
+A backtester for [IMC Prosperity 4](https://prosperity.imc.com/) algorithms, forked from [jmerle's Prosperity 3 backtester](https://github.com/jmerle/imc-prosperity-3-backtester) to fit IMC Prosperity 4, and has added some convenient features that I personally use. The output format closely matches the official submission environment so it remains compatible with existing visualizer tooling.
 
 ## Usage
 
